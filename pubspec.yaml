@@ -1,0 +1,57 @@
+name: presensi_1
+description: "A new Flutter project."
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0' # Saya perbarui ini ke rentang yang lebih umum
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  # 1. Untuk membuat data CSV
+  csv: ^6.0.0
+  
+  # 2. Untuk mencari lokasi folder di HP
+  path_provider: ^2.1.3
+  
+  # 3. Untuk membuka file (Excel, dll)
+  open_file: ^3.4.2
+
+  camera: ^0.10.5+9
+  google_mlkit_face_detection: ^0.11.0  # <--- INI PERBAIKANNYA
+  permission_handler: ^11.3.1
+
+  image_picker: ^1.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0 # Saya ganti ke versi yang lebih baru, 3.0.0 sudah sangat lama
+
+# Bagian ini tetap sama
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/logo.png
+
+  # assets:
+  #   - images/a_dot_burr.jpeg
+  #   - images/a_dot_ham.jpeg
+
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic
+
+#
+# --- DAN DIHAPUS DARI SINI ---
+# (baris-baris di bawah ini sudah tidak ada lagi)
+#
